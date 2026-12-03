@@ -7488,6 +7488,11 @@ romzj.com##.sectionThree
 roomie.tw##div[id^="outer_Post"]
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > div[id^="ts_ad_native"])
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > ins)
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
+rou.video##div.min-w-0[style^="overflow-anchor:"]
+rou.video##div[data-slot]
 rouman5.com###headlessui-portal-root
 rouman5.com##.col-md-4 > div.row:has(> div.col > div[style] > ins[id])
 rouman5.com##.col-md-4 > div.row:has(> div.col > h5:contains(支持一下吧))

@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-02 22:49:42
-! Total count: 28673
+! Version: 2026-12-04 03:15:42
+! Total count: 28675
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -9241,6 +9241,11 @@ romzj.com##.sectionThree
 roomie.tw##div[id^="outer_Post"]
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > div[id^="ts_ad_native"])
 rou.video##.grid > div[class^="col-span"]:has(> div[class] > ins)
+rou.video##aside > section div.border-b:has(> div.min-w-0[style^="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div.min-w-0[style="overflow-anchor:"])
+rou.video##div.grid[style^="overflow-anchor:"]:has(> div[class][style="display:contents"] > a[href^="/api/hop/"])
+rou.video##div.min-w-0[style^="overflow-anchor:"]
+rou.video##div[data-slot]
 rouman5.com###headlessui-portal-root
 rouman5.com##.col-md-4 > div.row:has(> div.col > div[style] > ins[id])
 rouman5.com##.col-md-4 > div.row:has(> div.col > h5:contains(支持一下吧))
@@ -12032,6 +12037,7 @@ zzzyk.com###Tinfo
 ||283.laobanfa.com^
 ||287mm.com/6-js/
 ||2898.com/index/flowexchange/getGoods?
+||28fszdygm6.com^
 ||28hse.com/adsman/www/images/
 ||28ksw.com^*/0
 ||28ksw.com^*/1
@@ -12351,6 +12357,7 @@ zzzyk.com###Tinfo
 ||44ipavmq2n.com^
 ||44pd.com^*xds/
 ||44r9fl.xyz^
+||45myi5mxf.com^
 ||4667gwyg1.com^
 ||46q8oxohlt.com^
 ||46y7erj0mw.com^
@@ -13480,6 +13487,7 @@ zzzyk.com###Tinfo
 ||aafuck.xyz^$third-party
 ||aaid.umeng.com^
 ||aaoffice.cn^
+||aar2axdd3.com^
 ||aatv.app/sport/sport.js
 ||aaxggkj.com^
 ||ab.cnbanbao.com^
@@ -16949,6 +16957,7 @@ zzzyk.com###Tinfo
 ||dsqzk.cn^
 ||dstbekdf.xyz^
 ||dstbunkfw.xyz^
+||dstmsz.click^
 ||dszvvdcmzxztte.com^
 ||dt243100.com^
 ||dtckvpc.cn^
@@ -20015,7 +20024,6 @@ zzzyk.com###Tinfo
 ||jfxefv.icu^
 ||jfyb6.com^
 ||jg0y00ciyr.com^
-||jg1668.com^$3p
 ||jg1668.com^$third-party
 ||jg8zueqa4e.com^
 ||jgdzthrmmhnddc.com^
@@ -20285,7 +20293,6 @@ zzzyk.com###Tinfo
 ||js22f.net^
 ||js6.efyt6.com^
 ||jsb.qianzhan.com^
-||jsckjqr.com^$3p
 ||jsckjqr.com^$third-party
 ||jscode.acg68.com^
 ||jscode.jbzj.com^
@@ -20608,6 +20615,7 @@ zzzyk.com###Tinfo
 ||kinleung.cn^
 ||kissfang.cn^
 ||kiuee8.com^
+||kiuys812v6.com^
 ||kivo.fun^
 ||kiwi8.top/media/plugins/jquery_confirm/
 ||kiwihk.net^$3p
@@ -20684,7 +20692,6 @@ zzzyk.com###Tinfo
 ||kokojia.com^$3p
 ||kokojia.com^$third-party
 ||koljnda.com^
-||kolsh.cn^$3p
 ||kolsh.cn^$third-party
 ||komiic.com/ads/
 ||kongzhong.com/style/newindex/js/tad.js
@@ -21485,18 +21492,15 @@ zzzyk.com###Tinfo
 ||m.kukudm.com/mg/show1.js
 ||m.kukudm.com/mg/show2.js
 ||m.lelekan.com/sp/
-||m.m216j.cn^$3p
 ||m.m216j.cn^$third-party
 ||m.manhua123.net/js/com1.js
 ||m.mianbao99.com/js/detail.js
-||m.nanyangqiaoxiang.cn^$3p
 ||m.nanyangqiaoxiang.cn^$third-party
 ||m.nereus.live^
 ||m.niupizhi.net/lokedpgdjs
 ||m.pianba.tv/ad/
 ||m.pmtong.shop^
 ||m.q1xs.com/17mb/script/wap.js
-||m.qhxcdmfj.cn^$3p
 ||m.qhxcdmfj.cn^$third-party
 ||m.qishuba.com/jump/
 ||m.qiushuzw.com/9CB0D8A5/2dfc69b0d8a5.js
@@ -21662,7 +21666,6 @@ zzzyk.com###Tinfo
 ||mcmod.cn/editor/upload/20221126/1669399546_2_ONBt.
 ||md.tvzhe.com^
 ||mddcloud.*/oweApi/ad/
-||mdfsbn.com^$3p
 ||mdfsbn.com^$third-party
 ||mdhotidv.com^
 ||mdhxyhl.cn^
@@ -22010,7 +22013,6 @@ zzzyk.com###Tinfo
 ||ms4.applovin.com^
 ||ms4.applvn.com^
 ||mscbsc.com/images/5g300x90.jpg
-||mscs.svaeuzh.cn^$3p
 ||mscs.svaeuzh.cn^$third-party
 ||msdk.voiceads.cn^
 ||msdn.hk/templets/msdn/*/gg.js
@@ -22586,7 +22588,6 @@ zzzyk.com###Tinfo
 ||oewtuho.cn^
 ||oeya.com^$domain=myptt.cc
 ||of384py2xt.com^
-||ofd.meng-an.cn^$3p
 ||ofd.meng-an.cn^$third-party
 ||offcn.com/index.php?m=dbsource&c=call&a=get&id=75
 ||offcn.com/index.php?m=dbsource&c=call&a=get&id=77
@@ -22598,7 +22599,6 @@ zzzyk.com###Tinfo
 ||ofooe.cn^
 ||ofreadingand.biz^
 ||ofweek.com/pop/ad/
-||og.zyzjpx.cn^$3p
 ||og.zyzjpx.cn^$third-party
 ||og2ebeuxa.com^
 ||og7231kq7.com^
@@ -22883,6 +22883,7 @@ zzzyk.com###Tinfo
 ||p6-be-pack-sign.pglstatp-toutiao.com^
 ||p66-ad.adkwai.com^
 ||p66jed4iv.com^
+||p6kw8oizo.com^
 ||p6q6qpze3f.com^
 ||p74ugyuur.com^
 ||p78vz5tcho.com^
@@ -23033,6 +23034,7 @@ zzzyk.com###Tinfo
 ||pediatrist53.com^
 ||peise.net/Skin/js/global.
 ||pejrq.xyz^
+||pemsrv.com^
 ||pengauto.cn^
 ||pengtu.cc^*.png
 ||pengwei168.com/addons/321.gif
@@ -23529,6 +23531,7 @@ zzzyk.com###Tinfo
 ||qf21yrnmnk.com^
 ||qf51ho9qtz.com^
 ||qfc4ac1f6.com^
+||qfc8iw6zn.com^
 ||qfcdgy.cn^
 ||qfnoyix.cn^
 ||qgckb3ov46.com^
@@ -23869,7 +23872,6 @@ zzzyk.com###Tinfo
 ||r44r4l5na1.com^
 ||r45jho6ug.com^
 ||r4uws5iu3g.com^
-||r528e.cn^$3p
 ||r528e.cn^$third-party
 ||r5dfwjtb.icu^
 ||r5g13d8py3.com^
@@ -24231,7 +24233,6 @@ zzzyk.com###Tinfo
 ||rypebb.icu^
 ||rywnvzd.cn^
 ||rz0f7uxv9.com^
-||rz261.cn^$3p
 ||rz261.cn^$third-party
 ||rz2xtcvuy.com^
 ||rz38db915.com^
@@ -24271,6 +24272,7 @@ zzzyk.com###Tinfo
 ||s.zixuntop.com^
 ||s002o2hkg.com^
 ||s00hv1jp8.com^
+||s038i8oe9r.com^
 ||s0khf11i8.com^
 ||s0p6s02x28.com^
 ||s1-a1.dnvodcdn.me^*.mp4
@@ -24740,6 +24742,7 @@ zzzyk.com###Tinfo
 ||slfango.ltd^
 ||slit.cn/slimages/
 ||slonlyuse.shop^
+||slprwfs5k.com^
 ||slsuggestion.live^
 ||slutcmail.com^
 ||slz99md2o.com^
@@ -25315,6 +25318,7 @@ zzzyk.com###Tinfo
 ||tdsdk.cpatrk.net^
 ||tdsdk.xdrig.com^
 ||tdxs5.cc/m
+||te4k34oqgm.com^
 ||teacher.php.cn/php/
 ||teads.tv^$third-party
 ||tebv.cn^
@@ -25601,7 +25605,6 @@ zzzyk.com###Tinfo
 ||tom.com/*TomFlashAd
 ||tom.com/adsender/
 ||tomharrph.com^
-||tongbaimi.cn^$3p
 ||tongbaimi.cn^$third-party
 ||tonghuacun.com/js/uc.js
 ||tongj.xilu.com^
@@ -25696,7 +25699,6 @@ zzzyk.com###Tinfo
 ||trektinyreproduce.com^
 ||trendmicro.com.tw/wp-content/uploads/*Banner
 ||trends.com.cn/k.js
-||trenhdg.com^$3p
 ||trenhdg.com^$third-party
 ||trepanation07.top^
 ||trerqekuw.com^
@@ -26670,6 +26672,7 @@ zzzyk.com###Tinfo
 ||w9cvyte89.com^
 ||w9p70nort.com^
 ||wa.kuwo.cn/lyrics/img/kwgg/
+||wackighuqaposf.com^
 ||wacowla.com/wp-content/plugins/popover/js/
 ||wagzqhq.cn^
 ||waioidmwg.com^
@@ -26915,6 +26918,7 @@ zzzyk.com###Tinfo
 ||wogukcd.xyz^
 ||wohewodejxp.top^
 ||wonderhsjnsd.com^
+||wondering12.com^
 ||woozooo.com/img/*.js
 ||worjeklmq.com^
 ||workers.dev^$domain=axiang.cc
@@ -27886,7 +27890,6 @@ zzzyk.com###Tinfo
 ||yiqifa.com^*.js$third-party
 ||yiren34.com/js/
 ||yirendajiankang.com^
-||yitongfang.com^$3p
 ||yitongfang.com^$third-party
 ||yitongwl.cn^
 ||yiunpfniv.com^
@@ -28408,7 +28411,6 @@ zzzyk.com###Tinfo
 ||zhizhunbao.top^
 ||zhongkaowu.com^$3p
 ||zhongkaowu.com^$third-party
-||zhongwangmy.cn^$3p
 ||zhongwangmy.cn^$third-party
 ||zhongyi.ifeng.com/a/zt.js
 ||zhongyoo.com/img/js/tongji.js
