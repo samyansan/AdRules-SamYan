@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-10 10:16:00
-! Total count: 28691
+! Version: 2026-12-11 05:53:36
+! Total count: 28699
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -10830,7 +10830,11 @@ x3cn.com###portal_block_12045
 x3cn.com##body > div#qmenu_menu ~ div[style]:has(> a[target="_blank"])
 x3cn.com##div[style="margin:3px auto"] + table
 x3cn.com#?#body > div#qmenu_menu ~ div[style]:has(> a[target="_blank"])
+x6d.com##.dad.addd
+x6d.com##.index-top-ad
+x6d.com##.index-wz-ad
 x6d.com##li:has(> .myad)
+x6d.com##li:has(> a[rel~="sponsored"])
 x6d.com#?#li:-abp-has(> .myad)
 x6d.com#?#li:has(> .myad)
 x6d.com,xiaodao0.com##a[href^="/ad."]
@@ -16579,6 +16583,7 @@ zzzyk.com###Tinfo
 ||delivery-pc.wasu.cn/d/frontJs/3.0$rewrite=abp-resource:blank-js,domain=wasu.cn
 ||delivery-pc.wasu.cn/d/js/
 ||delivery.wasu.cn^
+||dell.com^$domain=kmh001.com
 ||demaxiya.com/v4/dd/
 ||dependence39.com^
 ||deqixs.com/config/
@@ -18239,6 +18244,7 @@ zzzyk.com###Tinfo
 ||gk1.zjbiz.net^
 ||gk99.com/static/js/a-d-sys.js
 ||gkhergik.com^
+||gkhvwn.com^
 ||gkjmev3.com^
 ||gklsfigkom.com^
 ||gknybkl.cn^
@@ -20671,6 +20677,7 @@ zzzyk.com###Tinfo
 ||kmdjdu5cc.com^
 ||kmf.com/da/do
 ||kmgfjc.cn^
+||kmh001.com/images/ad/
 ||kmhmyaj.cn^
 ||kmhnk00.com^
 ||kmihknj.cn^
@@ -24760,6 +24767,7 @@ zzzyk.com###Tinfo
 ||smartmail.cyou^
 ||smartmuchang.com^
 ||smartnextusa.com^
+||smashing64.com^
 ||smetrics.samsung.com^
 ||smfjfgie.xyz^
 ||smkqwa.icu^
