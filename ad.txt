@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-14 20:10:22
-! Total count: 28719
+! Version: 2026-12-15 21:39:11
+! Total count: 28738
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -2217,6 +2217,7 @@ $websocket,domain=wap.yushuwu.cloud
 91porna.com##.h-full.swiper
 91porna.com##.row > div.flex-container:has(> a[href][target="_blank"] > img)
 91porna.com##.row > div[class^="col"]:has(> .video-wrap > a.checkNum)
+91porna.com##.ssp-layout
 91porna.com##div[class^="col"] div.filters:has(a.checkNum)
 91porna.com,json.cn,pianyuan.org,qixingquan.com##.modal-backdrop
 91porny.com###playerJsvLayer.jsv-layer
@@ -3877,6 +3878,7 @@ china.cn##.lianmeng_search
 china.cn##.ltp_box
 china.cn##.search_RightShow
 china.cn##.search_video
+china.co,xchina01.com##div[id^="core-zone-"]
 china.com##.baidu
 china.com##.mm
 china.com##.mxm
@@ -10857,8 +10859,9 @@ xcar.com.cn##div[class^="adset"]
 xchina.co##.block-overlay
 xchina.co##.photo-items > .auto-height
 xchina.co##.photo-items > div[class^="item auto-height"]
-xchina.co##div[data-block-overlay]
 xchina.co##div[style="container-type:inline-size"]
+xchina.co,xchina01.com##div.ph:has(> a[rel="nofollow noopener sponsored"])
+xchina.co,xchina01.com##div[data-block-overlay]
 xchina001.online###core-zone-4
 xchina001.online###z-extra-2
 xchina001.online###z-extra-3
@@ -10866,6 +10869,10 @@ xchina001.online##.z-gate-mask
 xchina001.online##.z1-strip
 xchina001.online##.z2-slot
 xchina001.online##.z3-root
+xchina01.com##+js(set-constant, __ad_free, true)
+xchina01.com##body > div[class$="-root"]
+xchina01.com##body > div[class^="z-"]
+xchina01.com#%#//scriptlet('set-constant', '__ad_free', 'true')
 xclient.info###pop_business
 xdf.cn##.footadv
 xdf.cn##.middleadv
@@ -11446,6 +11453,7 @@ zzzyk.com###Tinfo
 ||06evyxnibl.com^
 ||06f2egypr.com^
 ||06hkgn0jl3.com^
+||06t61ogyqt.com^
 ||07073.com/api/getKfList?
 ||07073.com/pc/js/right-ad.
 ||0722fc.com/index/index.php?/ajax/get_adv/
@@ -12327,11 +12335,13 @@ zzzyk.com###Tinfo
 ||3xeedcdci.com^
 ||3xeo00tqz.com^
 ||3yej.xyz^
+||3yj762zel0.com^
 ||3ylj411rdn.com^
 ||3zmmm.net/ggxx/
 ||40407.com/plus/rpad/
 ||40407.com/plus_rpad_
 ||4080kan.com/js/head
+||40c0tbqi5f.com^
 ||40fenzhong.com^
 ||40nao7anx6.com^
 ||40vhwswtr6.com^
@@ -12803,6 +12813,7 @@ zzzyk.com###Tinfo
 ||69shux.com/js/otherad.
 ||6a4oabslx.com^
 ||6acupxubky.com^
+||6aerim5udv.com^
 ||6aontlsdf.com^
 ||6aoodbdx94.com^
 ||6aqqzbehy.com^
@@ -12841,6 +12852,7 @@ zzzyk.com###Tinfo
 ||6lpm5zq6t3.com^
 ||6mdf9teiz.com^
 ||6mdgv1kmj.com^
+||6mfdtibxf1.com^
 ||6mh8.com^
 ||6mrhrbfqw9.com^
 ||6mujth3wgx.com^
@@ -16403,6 +16415,7 @@ zzzyk.com###Tinfo
 ||d6gsujd8v.com^
 ||d6odox96rf.com^
 ||d6y6etzkk.com^
+||d7hjyj6s02.com^
 ||d7rn5gu7i2.com^
 ||d7w6tvhhww.com^
 ||d7ynwsj5l.com^
@@ -17106,6 +17119,7 @@ zzzyk.com###Tinfo
 ||dzihsqn.icu^
 ||dzkwj0y.xyz^
 ||dzmanga.com/s/page_runtime_v5.js
+||dzpk40da28.com^
 ||dzwww.com/data/js/asp_$script
 ||dzwww.com/images/ad_down.js
 ||dzwww.com/k.js
@@ -19515,6 +19529,7 @@ zzzyk.com###Tinfo
 ||ii.joqtfa.cn^
 ||ii1.chajiaotong.com^
 ||ii4mju7bta.com^
+||ii632z81q4.com^
 ||iia1.pikacn.com^
 ||iiahutvaa.com^
 ||iiauu.cn/777/
@@ -22283,6 +22298,7 @@ zzzyk.com###Tinfo
 ||ndhfz9zw2.com^
 ||ndpfxnu.com^
 ||ndqcz0e.xyz^
+||nduvmxrh.com^
 ||necessitate22.com^
 ||neets.cc/assets/js/dup.js
 ||nefbjp.xyz^
@@ -23957,6 +23973,7 @@ zzzyk.com###Tinfo
 ||realtime-bid.com^
 ||realwanghao.com^
 ||recds7.icu^
+||reception88.com^
 ||recmd-cmp.hismarttv.com^
 ||recommend-drcn.hms.dbankcloud.cn^
 ||record.kuai.xunlei.com^
@@ -24174,6 +24191,8 @@ zzzyk.com###Tinfo
 ||rrjc.com/home/seo/ad/
 ||rrpaafci9i.com^
 ||rrsxes4oy.com^
+||rrunion.com^$3p
+||rrunion.com^$third-party
 ||rrxddl.xyz^
 ||rrxzhpheqaprva.com^
 ||rryy99.com/statics/js/stat.js
