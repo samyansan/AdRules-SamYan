@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-18 19:55:02
-! Total count: 28780
+! Version: 2026-12-19 01:18:52
+! Total count: 28785
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -198,7 +198,7 @@ $websocket,domain=wap.yushuwu.cloud
 .fun/*/17*/*.css?r=0$third-party
 .fun/ad/
 .gif$3p,domain=zxc.dongludi.top|m.7ktw.com|922tp.com|cl.wpio.xyz|yasem5.com|1024pa.com|avbebe.com|cb.wpio.xyz
-.gif^$image,3p,domain=4hu.tv|g655p8.com|d44t95.com
+.gif^$image,3p,domain=4hu.tv|g655p8.com|d44t95.com|32y9de.com
 .gif|$3p,domain=91xx133.cc
 .gif|$domain=/87[0-9]{2}ck\.cc/
 .gif|$domain=18j.tv
@@ -1576,6 +1576,11 @@ $websocket,domain=wap.yushuwu.cloud
 32r.com##.gsxzdz > ul > dt
 32r.com##[onclick*="@"]
 32r.com##span + p + div > dt
+32y9de.com,g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(no-setTimeout-if, getAd)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-constant, Object.prototype.getAd, noopFunc)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
 3322.cc###addr
 3322.cc##[onclick*=".gsxzq."]
 33am.cn##.bd_980_90
@@ -5413,9 +5418,6 @@ fznews.com.cn##.kuang100_right
 g-mh.org,godamh.com##.adshow
 g-years.com,ghoffice.cc,gpsuu.com,mydigit.cn###main > .textMes
 g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
-g655p8.com,d44t95.com,4hu.tv##+js(no-setTimeout-if, getAd)
-g655p8.com,d44t95.com,4hu.tv##+js(set-constant, Object.prototype.getAd, noopFunc)
-g655p8.com,d44t95.com,4hu.tv##+js(set-local-storage-item, /^__ad/, $remove$)
 g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
 g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('prevent-setTimeout', 'getAd')
 g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-constant', 'Object.prototype.getAd', 'noopFunc')
@@ -23326,6 +23328,7 @@ zzzyk.com###Tinfo
 ||poqwua.cn^
 ||porn87.com/static/stream_ads/
 ||porqbb.icu^
+||portal.instruno.com/public3/json/a.json
 ||porthole58.top^
 ||pos.baidu.com^
 ||pos23t6jw.com^
@@ -25849,6 +25852,7 @@ zzzyk.com###Tinfo
 ||ttks.tw/js/otherad.
 ||ttkxny.com^
 ||ttly888.com^
+||ttqvocud.com^
 ||ttvosc.com^
 ||ttykabh.icu^
 ||ttzerqriro.com^
@@ -26381,6 +26385,7 @@ zzzyk.com###Tinfo
 ||v62hjyw4o.com^
 ||v6jt.cn^
 ||v700rtlhd.com^
+||v7d73e21yj.com^
 ||v7mf6q1mx.com^
 ||v84tz11w7.com^
 ||v85ps46o4.com^
