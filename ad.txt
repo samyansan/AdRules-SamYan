@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-22 14:18:22
-! Total count: 28821
+! Version: 2026-12-23 02:40:49
+! Total count: 28822
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -9341,6 +9341,7 @@ serengeseba.com##.content > li > a[href^="http"]
 seselah.com###video-ads
 setn.com###FBAnchor
 setn.com###aspnetForm > .rightFloat
+setn.com##+js(remove-node-text, script, GoogleADExecute)
 setn.com##.e_ad
 setn.com##.header-left-banner
 setn.com##.header-right-banner-b
