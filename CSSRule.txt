@@ -9030,6 +9030,7 @@ x6d.com#?#li:has(> .myad)
 x6d.com,xiaodao0.com##a[href^="/ad."]
 x6g.com##.addd
 x6g.com##.news-article_container > ul > li[class]:has(> a[href^="/ad.php?aHR0c"])
+x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 x99av.com##+js(set-constant, ADSOBJET, {})
 xbeibeix.com##+js(no-setTimeout-if, /\.height\(\) == 0|adsbygoogle/)
 xbeibeix.com#@#.google-ad
