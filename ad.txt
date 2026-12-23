@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-23 21:00:26
-! Total count: 28824
+! Version: 2026-12-24 06:30:29
+! Total count: 28828
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -6432,6 +6432,7 @@ ifeng.com##div[class^="d_box-"]
 ifeng.com##div[class^="dbox"]
 ifeng.com##div[class^="games_ad_"]
 ifeng.com##div[class^="h"] > div[class$="-main"]
+ifeng.com##div[class^="index_box_r_"] > div.clearfix > div[class^="index_center_box_"]:has(> div[class^="index_title_box_"] > a[href^="https://shop41119535.m.youzan.com/"])
 ifeng.com##div[class^="index_topBox_"]
 ifeng.com##div[class^="index_top_box_"]
 ifeng.com##div[class^="index_yaowen_center"] div[class^="index_news_list_"]:has(a[target="_blank"] + img[src^="https://x0.ifengimg.com/feprod/"])
@@ -11851,6 +11852,7 @@ zzzyk.com###Tinfo
 ||1990tu.com^$3p
 ||1990tu.com^$third-party
 ||1999019.com^
+||199taiirg.com^
 ||19dkfu1wg.com^
 ||1a7pxa2r7.com^
 ||1aa0yygqst.com^
@@ -16272,6 +16274,7 @@ zzzyk.com###Tinfo
 ||cs.37see.com^$3p
 ||cs.37see.com^$third-party
 ||cs.luckyorange.net^
+||csagy26co.com^
 ||csaimall.com^$popup,3p
 ||csaimall.com^$popup,third-party
 ||cscbd31jv.com^
@@ -26729,6 +26732,7 @@ zzzyk.com###Tinfo
 ||vxotu.com/i/*.gif
 ||vxydbok.com^
 ||vyczp.cn^
+||vyjpuhny.com^
 ||vyq5segjv.com^
 ||vyreat.icu^
 ||vysr4o0eg.com^
