@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2026-12-30 12:45:36
-! Total count: 28564
+! Version: 2026-12-30 21:35:23
+! Total count: 28570
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -6591,6 +6591,7 @@ ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [i
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [id*="00"]:not(.result):not(.result-op) > tbody
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [id*="00"]:not(.result):not(.result-op) > ul
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > [style*="important"]
+ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div > div[data-placeid]
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div.result[data-cost]:has(.c-row > a[target="_blank"] > span:contains(腾讯广告))
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div:has(.ec-tuiguang)
 ipv6.baidu.com,www.baidu.com,www1.baidu.com,xueshu.baidu.com###content_left > div:not([class]) > div[data-placeid]
@@ -9209,6 +9210,7 @@ riaway.com##.info_message_container
 right.com.cn###hd > div.wp > div.hdc > h2 img.boardlogo
 right.com.cn##.wp > .a_t:has(> table > tbody > tr > td > .adsbygoogle)
 right.com.cn##a[href^="https://jd.dangbei.com/"]
+right.com.cn##body > #enshan_grid_wrap
 right.com.cn#@##sitefocus.focus
 rising.cn###left50
 rising.cn###lowerrightAd
@@ -11439,6 +11441,7 @@ zzzyk.com###Tinfo
 ||03in08p3r1.com^
 ||03mhpavj25.com^
 ||03mnj87wir.com^
+||03stxs0k92.com^
 ||042.cn/adver/
 ||0439.com/javascript.php?part=advertisement&
 ||049bv1hdzn.com^
@@ -19204,6 +19207,7 @@ zzzyk.com###Tinfo
 ||huifangwen.com^
 ||huihuiqi.com^
 ||huiji-fs.oss-cn-qingdao.aliyuncs.com/huijiad/
+||huijiwiki.com/api/advertising/
 ||huimg.cn/e/hd.e.wap.
 ||huiruwei.com^
 ||huitoukao.com^
@@ -27431,6 +27435,7 @@ zzzyk.com###Tinfo
 ||xmm.wxc.cc^
 ||xmmnsl.com^
 ||xmrc.com.cn/net/info/html/
+||xmsv803b0q.com^
 ||xmxupz.xyz^
 ||xmywlyh.cn^
 ||xn--*.xn--fiqs8s:
@@ -27640,6 +27645,7 @@ zzzyk.com###Tinfo
 ||y40milgijh.com^
 ||y4g8fgj6ra.com^
 ||y55lspa2v6.com^
+||y5ey2l5686.com^
 ||y66xvgo5i.chuimg.com^
 ||y6a7ap3io3.com^
 ||y6p7022ep4.com^
