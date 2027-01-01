@@ -3,8 +3,8 @@
 ! Powerd by SamSan
 ! Description: Just a merged Adblock rule. Nothing more
 ! Expires: 6 hours (update frequency)
-! Version: 2027-01-01 22:26:12
-! Total count: 28609
+! Version: 2027-01-02 07:12:13
+! Total count: 28616
 
 $3p,websocket,xhr,domain=qiyoudy2.com|qiyoudy4.com
 $3p,xhr,domain=subhd.tv|subhdtw.com|zzzzz688.com
@@ -1738,14 +1738,10 @@ $websocket,domain=wap.yushuwu.cloud
 423down.com##.entry > strong > p
 423down.com##.excerpt > li:has(.info .cat a[rel$="tag"]):contains(产品推荐)
 423down.com##.menu > .menu-item:nth-child(n+6)
-423down.com##.post-related > ul > li:has(> a[href^="http"]:not([href*="423down."]))
 423down.com##.widget_d_banner
 423down.com##LI.item:has(.sticky-post)
 423down.com##a[href*="/go."] > img
 423down.com##h3 > a[href^="https://mp.weixin.qq.com/s/"][target="_blank"] > span
-423down.com##li:has(> .info > .cat > a[rel="category tag"]:contains(推广))
-423down.com##li:has(> .item-thumb > .item-category:contains(推广))
-423down.com##li:has(> .pic[href^="http"]:not([href*="423down."]))
 423down.com##span > a > b
 423down.com#?#.excerpt > li:has(.info .cat a[rel$="tag"]):contains(产品推荐)
 423down.com#?#.post-related > ul > li:-abp-has(> a[href^="http"]:not([href*="423down."]))
@@ -7234,7 +7230,9 @@ kdnet.net##.c_spread
 kdnet.net##.download-bar
 kdnet.net##a[href*=".tmall.com/?spm="] > img
 kdocs.cn##.business-list-wrap
+kdslife.com##.game-zone-ad
 kdslife.com##.header-swiper
+kdslife.com##.sb-header-banner
 kdslife.com,pchome.net##.weixin
 ke.qq.com##.bottom-bar
 kehuan.net.cn##.bread_728x90
@@ -8796,7 +8794,9 @@ pincong.rocks#%#//scriptlet("prevent-setInterval", "Ad Block")
 pindao.hao123.com##.cmsad_wrapper
 ping.chinaz.com##.sth > .col-red
 ping0.cc###adjright
+ping0.cc###adkright
 ping0.cc##.xeeles
+ping0.cc##.xfeles
 ping0.cc##a[rel="noopener nofollow"][target="_blank"]:has(> [class^="close"])
 pinggu.org##.banner2015
 pinggu.org##.hdbanner
@@ -9877,6 +9877,7 @@ sunnylife.tw##div[style="min-width: 300px; min-height:400px;"]
 sunofbeach.net##div[id$="-ad"]
 suopao.org##.tr3.t_one[onmouseout]
 supercloudsms.com##.container > a > img
+supercloudsms.com##.container > img
 supercloudsms.com##a[href^="/redirect?"]
 superlife.ca##.sidebar-ad-zone
 supermoto8.com###myModal
@@ -10418,6 +10419,9 @@ vikacg.com##a[href^="https://acg01.com/]"]
 vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
 vikacg.com#%#//scriptlet('json-prune', 'data.item data.ads')
 vikacg.com#%#//scriptlet('prevent-window-open', '!/external')
+vikacg.work,vikacg.com##a.w-full[data-ad-index]
+vikacg.work,vikacg.com##a[href^="http"] > img[src*="/assets/moonlight/"]
+vikacg.work,vikacg.com##div[role="link"] > img[src*="/assets/moonlight/"]
 vip.diaoyu18.com##.container > a[target="_blank"]
 vip.diaoyu18.com##.huadong > div[style="text-align: center;margin-bottom: 10px;"]
 vipthz.com###fwin_content_imc_attachad [style="WIDTH: 100%; padding-left:10px;"] > div > a[href][target="_blank"] > img
@@ -10548,6 +10552,7 @@ weather.com.cn##div[id^="adpos"]
 weather.com.cn,wed114.cn#@#.adpic
 webhd.top##.justify-content-center.pt-2
 webjx.com###middleimg
+webkaka.com###adMatrixContainer
 webkaka.com##.pNavigateAd
 webkaka.com##.pTopTextAd
 webkaka.com##a[href*=".simcentric."]
@@ -12668,6 +12673,7 @@ zzzyk.com###Tinfo
 ||5dycay3rr.com^
 ||5dyx.com/static/jquery.js
 ||5dyx.com/static/js/deny.js
+||5e0styd60.com^
 ||5e2hf0q3a.com^
 ||5e770lhs7b.com^
 ||5e9rwtjh1s.com^
@@ -20188,6 +20194,7 @@ zzzyk.com###Tinfo
 ||jklhs7u.com^
 ||jknnjk.com^
 ||jknrwe.cn^
+||jko6qst83.com^
 ||jkpzthxjt.com^
 ||jkzbjv.xyz^
 ||jljftl.xyz^
